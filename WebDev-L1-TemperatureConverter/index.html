@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thermo | Temperature Converter by Dhruv</title>
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin instantly.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <header class="top">
+    <span class="logo">THERMO<i></i></span>
+    <a class="nav-link" href="https://dhruvprotfolio.vercel.app/" target="_blank" rel="noopener">Made by Dhruv</a>
+  </header>
+
+  <main class="wrap">
+    <h1 class="title">
+      <span class="mask"><span class="rise grad" style="--d:.05s">Temperature</span></span>
+      <span class="mask"><span class="rise outline" style="--d:.18s">Converter</span></span>
+    </h1>
+    <p class="sub fade" style="--d:.35s">Celsius, Fahrenheit and Kelvin, all at once.</p>
+
+    <section class="panel fade" style="--d:.45s" aria-labelledby="panel-title">
+      <h2 id="panel-title" class="sr-only">Convert a temperature</h2>
+
+      <form id="converter" novalidate>
+        <label for="temp" class="label">Temperature value</label>
+        <div class="input-row">
+          <input id="temp" name="temp" type="text" inputmode="decimal" autocomplete="off"
+                 placeholder="e.g. 36.6" aria-describedby="error" required>
+        </div>
+        <p id="error" class="error" role="alert" aria-live="polite"></p>
+
+        <fieldset class="units">
+          <legend class="label">Input unit</legend>
+          <div class="segmented">
+            <input type="radio" name="unit" id="unit-c" value="C" checked>
+            <label for="unit-c">&deg;C <small>Celsius</small></label>
+            <input type="radio" name="unit" id="unit-f" value="F">
+            <label for="unit-f">&deg;F <small>Fahrenheit</small></label>
+            <input type="radio" name="unit" id="unit-k" value="K">
+            <label for="unit-k">K <small>Kelvin</small></label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn" id="convert">Convert</button>
+      </form>
+
+      <div class="presets">
+        <span class="label">Quick picks</span>
+        <div class="chips">
+          <button type="button" class="chip" data-value="0" data-unit="K">Absolute zero</button>
+          <button type="button" class="chip" data-value="8" data-unit="C">Nashik winter morning</button>
+          <button type="button" class="chip" data-value="98.6" data-unit="F">Body temperature</button>
+          <button type="button" class="chip" data-value="40" data-unit="C">Nashik in May</button>
+          <button type="button" class="chip" data-value="100" data-unit="C">Boiling chai</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="results" id="results" aria-live="polite" aria-label="Converted values" hidden>
+      <div class="thermo" aria-hidden="true">
+        <div class="thermo-tube"><div class="thermo-fill" id="fill"></div></div>
+        <div class="thermo-bulb"></div>
+      </div>
+
+      <div class="result-body">
+        <div class="result-grid">
+          <article class="result" data-unit="C">
+            <span class="result-unit">Celsius</span>
+            <p><span class="result-value" id="out-C">0</span><span class="result-sym">&deg;C</span></p>
+          </article>
+          <article class="result" data-unit="F">
+            <span class="result-unit">Fahrenheit</span>
+            <p><span class="result-value" id="out-F">0</span><span class="result-sym">&deg;F</span></p>
+          </article>
+          <article class="result" data-unit="K">
+            <span class="result-unit">Kelvin</span>
+            <p><span class="result-value" id="out-K">0</span><span class="result-sym">K</span></p>
+          </article>
+        </div>
+        <p class="verdict" id="verdict"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Designed &amp; built by <a href="https://dhruvprotfolio.vercel.app/" target="_blank" rel="noopener">Dhruv Tripathi</a> &middot; Oasis Infobyte Web Dev &middot; Level 1, Task 3
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
