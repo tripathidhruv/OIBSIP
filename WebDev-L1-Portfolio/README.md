@@ -1,6 +1,6 @@
 # Personal Portfolio: Dhruv Tripathi
 
-**Oasis Infobyte SIP · Web Development & Designing · Level 1, Task 2**
+**Oasis Infobyte SIP · Web Development & Designing · Level 1, Task 2**<br>
 **Built by:** Dhruv Tripathi
 
 My personal portfolio and digital résumé: who I am, what I build, the projects I've shipped, and how to reach me.

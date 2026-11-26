@@ -1,6 +1,6 @@
 # GoCampus: Landing Page
 
-**Oasis Infobyte SIP · Web Development & Designing · Level 1, Task 1**
+**Oasis Infobyte SIP · Web Development & Designing · Level 1, Task 1**<br>
 **Built by:** Dhruv Tripathi
 
 A static landing page for **GoCampus**, the real-time college bus tracking app I built as my diploma final-year project. The visual language (Kanit typography, dark `#0a0a0f` canvas, violet glow blobs, outline text, blue pill buttons with a shine sweep) matches my portfolio at [dhruvprotfolio.vercel.app](https://dhruvprotfolio.vercel.app/), so it reads as part of the same brand.

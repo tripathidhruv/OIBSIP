@@ -1,6 +1,6 @@
 # OIBSIP: Oasis Infobyte Internship Projects
 
-**Intern:** Dhruv Tripathi
+**Intern:** Dhruv Tripathi<br>
 **Track:** Web Development & Designing, **Level 1** (all 3 tasks)
 
 | Task | Project | Stack | Folder |

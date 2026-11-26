@@ -1,6 +1,6 @@
 # Thermo: Temperature Converter
 
-**Oasis Infobyte SIP · Web Development & Designing · Level 1, Task 3**
+**Oasis Infobyte SIP · Web Development & Designing · Level 1, Task 3**<br>
 **Built by:** Dhruv Tripathi
 
 An interactive tool that converts a temperature between **Celsius, Fahrenheit and Kelvin** and shows all three at once. It uses the same design language as my portfolio at [dhruvprotfolio.vercel.app](https://dhruvprotfolio.vercel.app/), and the background glow and thermometer change colour with the temperature: cold blue, mild violet, hot orange.
