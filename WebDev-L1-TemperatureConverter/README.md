@@ -9,7 +9,7 @@ An interactive tool that converts a temperature between **Celsius, Fahrenheit an
 
 ## Live demo
 
-_Add your deployed link here (GitHub Pages / Vercel / Netlify)._
+[thermo-dhruv.vercel.app](https://thermo-dhruv.vercel.app/)
 
 ## Screenshots
 

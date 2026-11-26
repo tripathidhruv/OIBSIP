@@ -9,7 +9,7 @@ A static landing page for **GoCampus**, the real-time college bus tracking app I
 
 ## Live demo
 
-_Add your deployed link here (GitHub Pages / Vercel / Netlify)._
+[gocampus-dhruv.vercel.app](https://gocampus-dhruv.vercel.app/)
 
 ## Screenshots
 

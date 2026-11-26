@@ -13,9 +13,9 @@ All three share one visual identity (Kanit typeface, dark canvas, violet and blu
 
 ## Live demos
 
-- Task 1: _add link_
+- Task 1: [gocampus-dhruv.vercel.app](https://gocampus-dhruv.vercel.app/)
 - Task 2: [dhruvprotfolio.vercel.app](https://dhruvprotfolio.vercel.app/)
-- Task 3: _add link_
+- Task 3: [thermo-dhruv.vercel.app](https://thermo-dhruv.vercel.app/)
 
 ## Demo videos
 
